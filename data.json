@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "user": {
     "login": "Wayhhow",
     "name": "Weihao Wu",
@@ -9,7 +9,7 @@
     "public_gists": 0
   },
   "stats": {
-    "total_stars": 35,
+    "total_stars": 36,
     "public_repos": 21,
     "languages_count": 5,
     "achievements": 5
@@ -42,7 +42,6 @@
     }
   ],
   "contributions": {
-    "2025-12-03": 0,
     "2025-12-04": 0,
     "2025-12-05": 0,
     "2025-12-06": 0,
@@ -407,7 +406,8 @@
     "2026-11-30": 0,
     "2026-12-01": 2,
     "2026-12-02": 6,
-    "2026-12-03": 22
+    "2026-12-03": 23,
+    "2026-12-04": 4
   },
   "projects": [
     {
@@ -432,6 +432,14 @@
       "lang": "JavaScript",
       "stars": 3,
       "url": "https://github.com/Wayhhow/survey-map",
+      "topics": []
+    },
+    {
+      "name": "ProsePrism",
+      "desc": "棱镜，把机器文本折射成自然流畅学术散文",
+      "lang": "Python",
+      "stars": 1,
+      "url": "https://github.com/Wayhhow/ProsePrism",
       "topics": []
     },
     {
@@ -469,14 +477,6 @@
         "ai-agents",
         "autonomous-agents"
       ]
-    },
-    {
-      "name": "trae-job-card",
-      "desc": "trae-job-card — an HTML project by Wayhhow",
-      "lang": "HTML",
-      "stars": 1,
-      "url": "https://github.com/Wayhhow/trae-job-card",
-      "topics": []
     }
   ]
 }
